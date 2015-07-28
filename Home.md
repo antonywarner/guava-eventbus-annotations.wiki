@@ -1,0 +1,1 @@
+https://travis-ci.org/antonywarner/guava-eventbus-annotations.svg?branch=master
