@@ -1,1 +1,1 @@
-https://travis-ci.org/antonywarner/guava-eventbus-annotations.svg?branch=master
+![https://travis-ci.org/antonywarner/guava-eventbus-annotations](https://travis-ci.org/antonywarner/guava-eventbus-annotations.svg?branch=master)
